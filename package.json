@@ -6,7 +6,9 @@
     "node": "22 || 24"
   },
   "scripts": {
+    "dev": "backstage-cli repo start app backend",
     "start": "backstage-cli repo start",
+    "start-backend": "yarn workspace backend start",
     "build:backend": "yarn workspace backend build",
     "build:all": "backstage-cli repo build --all",
     "build-image": "yarn workspace backend build-image",
